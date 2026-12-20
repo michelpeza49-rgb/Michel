@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Michel War 3D</string>
+    <string name="tagline">OPS TACTIQUES • COMBAT 3D</string>
+    <string name="hero_image_cd">Soldat Michel observant le champ de bataille 3D</string>
+    <string name="operator_portrait_cd">Portrait du commandant Michel</string>
+    <string name="play_mission_one">Lancer Mission 1</string>
+    <string name="mode_story">Mode Histoire</string>
+    <string name="mode_survival">Mode Survie</string>
+    <string name="mode_training">Entraînement</string>
+    <string name="mode_multiplayer">Multijoueur</string>
+    <string name="nav_home">Quartier</string>
+    <string name="nav_missions">Missions</string>
+    <string name="nav_arsenal">Arsenal</string>
+    <string name="nav_operators">Opérateurs</string>
+    <string name="nav_settings">Options</string>
+    <string name="btn_fire">TIRER</string>
+    <string name="btn_aim">VISER</string>
+    <string name="btn_sprint">COURIR</string>
+    <string name="btn_jump">SAUTER</string>
+    <string name="btn_reload">RECHARGER</string>
+    <string name="btn_grenade">GRENADE</string>
+    <string name="btn_pause">Pause</string>
+    <string name="victory_title">MISSION ACCOMPLIE</string>
+    <string name="defeat_title">SOLDAT À TERRE</string>
+</resources>
